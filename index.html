@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме Завтонова Романа</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Завтонов Роман</h1>
+    <p>Місто: Львів</p>
+    <p>Телефон: +38077777777</p>
+    <p>Email: zavtonovr@gmail.com</p>
+    <button onclick="toggleTheme()">Змінити тему</button>
+</header>
+
+<main>
+    <section>
+        <h2>Про мене</h2>
+        <p>
+            Я студент спеціальності «Кібербезпека».
+            Цікавлюся програмуванням, розробкою сайтів та дизайном.
+            Вивчаю Python, C++, HTML та Java.
+        </p>
+    </section>
+
+    <section>
+        <h2>Освіта</h2>
+        <p>Національний університет «Львівська політехніка»</p>
+        <p>Спеціальність: Кібербезпека</p>
+        <p>Рік вступу: 2024</p>
+        <p>2 курс</p>
+    </section>
+
+    <section>
+        <h2>Навички</h2>
+        <ul>
+            <li>Python</li>
+            <li>C++</li>
+            <li>HTML</li>
+            <li>Git</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Завтонов Роман</p>
+</footer>
+
+<!-- МОДАЛКА -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h3>Зворотній зв'язок</h3>
+
+        <!-- 🔥 НОВА ФОРМА -->
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Ім'я" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="text" name="subject" placeholder="Тема">
+            <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+
+        <button onclick="closeModal()">Закрити</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
